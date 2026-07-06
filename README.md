@@ -242,4 +242,4 @@ MIT License — see `LICENSE` for details.
 
 ## Author
 
-Designed and built end-to-end as a client project. System architecture, n8n workflow engineering, Google Sheets data modelling, dashboard API, and deployment by [Your Name].
+Designed and built end-to-end as a client project. System architecture, n8n workflow engineering, Google Sheets data modelling, dashboard API, and deployment by Tasnim Mahdiya.
