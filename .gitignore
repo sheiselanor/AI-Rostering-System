@@ -1,0 +1,34 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Secrets
+dashboard-api/.env
+dashboard-api/credentials/
+*.env
+*.pem
+*.key
+service-account.json
+
+# Build outputs
+dist/
+build/
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# n8n workflow exports (contain credentials if not cleaned)
+# Export clean versions only — strip all credential IDs before committing
+*.json.bak
